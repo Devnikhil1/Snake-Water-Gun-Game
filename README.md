@@ -59,4 +59,3 @@ The computer's choice is generated randomly, and the winner is decided based on 
 
 ---
 
-## 📷 Sample Output
